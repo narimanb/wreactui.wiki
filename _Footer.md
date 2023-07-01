@@ -1,1 +1,1 @@
-`@narimanb/windmill-react-ui-tailwindcss-3`
+Install via npm `npm i -D @narimanb/windmill-react-ui-tailwindcss-3`
