@@ -1,1 +1,1 @@
-footer
+`@narimanb/windmill-react-ui-tailwindcss-3`
