@@ -5,7 +5,7 @@ Once it is closed, through a click or `Esc` key press, focus is restored to the 
 # Import
 
 ```js
-import { Dropdown, DropdownItem } from '@narimanb/windmill-react-ui-tailwindcss-3'
+import { Dropdown, DropdownItem } from '@narimanb/wreactui'
 ```
 
 # Basics
@@ -91,7 +91,7 @@ This is what a complete example component looks like, with handlers, state, etc.
 > Code
 ```js
 import React, { useState } from 'react'
-import { Dropdown, DropdownItem, Badge, Button } from '@narimanb/windmill-react-ui-tailwindcss-3'
+import { Dropdown, DropdownItem, Badge, Button } from '@narimanb/wreactui'
 
 function DropdownExample() {
   const [isOpen, setIsOpen] = useState(false)
