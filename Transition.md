@@ -3,7 +3,7 @@ This component is a wrapper around `react-transition-group` that makes is it eas
 # Import
 
 ```js
-import { Transition } from '@narimanb/windmill-react-ui-tailwindcss-3'
+import { Transition } from '@narimanb/wreactui'
 ```
 
 # Basics
