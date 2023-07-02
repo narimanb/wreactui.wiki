@@ -1,7 +1,7 @@
 # Import
 
 ```js
-import { Alert } from '@narimanb/windmill-react-ui-tailwindcss-3'
+import { Alert } from '@narimanb/wreactui'
 ```
 # Type
 
