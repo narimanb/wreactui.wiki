@@ -8,7 +8,7 @@ import {
   TableBody,
   TableRow,
   TableCell,
-} from '@narimanb/windmill-react-ui-tailwindcss-3'
+} from '@narimanb/wreactui'
 ```
 
 # Complete example
