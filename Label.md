@@ -1,7 +1,7 @@
 # Import
 
 ```js
-import { Label } from '@narimanb/windmill-react-ui-tailwindcss-3'
+import { Label } from '@narimanb/wreactui'
 ```
 
 # Base
