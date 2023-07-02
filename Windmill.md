@@ -3,7 +3,7 @@ This page condensates information about the Windmill component that you may have
 # Import
 
 ```js
-import { Windmill } from '@narimanb/windmill-react-ui-tailwindcss-3'
+import { Windmill } from '@narimanb/wreactui'
 ```
 
 # Base
