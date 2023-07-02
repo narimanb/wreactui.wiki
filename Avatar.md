@@ -1,7 +1,7 @@
 # Import
 
 ```js
-import { Avatar } from '@narimanb/windmill-react-ui-tailwindcss-3'
+import { Avatar } from '@narimanb/wreactui'
 ```
 # Size
 
