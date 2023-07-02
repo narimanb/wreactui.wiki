@@ -1,7 +1,7 @@
 # Import
 
 ```js
-import { Button } from '@narimanb/windmill-react-ui-tailwindcss-3'
+import { Button } from '@narimanb/wreactui'
 ```
 # Size
 
