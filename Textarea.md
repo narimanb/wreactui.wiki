@@ -1,7 +1,7 @@
 # Import
 
 ```js
-import { Textarea } from '@narimanb/windmill-react-ui-tailwindcss-3'
+import { Textarea } from '@narimanb/wreactui'
 ```
 
 # Base
