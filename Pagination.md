@@ -1,7 +1,7 @@
 # Import
 
 ```js
-import { Pagination } from '@narimanb/windmill-react-ui-tailwindcss-3'
+import { Pagination } from '@narimanb/wreactui'
 ```
 
 # Base
