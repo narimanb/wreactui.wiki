@@ -1,7 +1,7 @@
 # Import
 
 ```js
-import { Badge } from '@narimanb/windmill-react-ui-tailwindcss-3'
+import { Badge } from '@narimanb/wreactui'
 ```
 
 # Type
