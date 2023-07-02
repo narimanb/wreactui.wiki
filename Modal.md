@@ -7,7 +7,7 @@ Also, notice that the layout is entirely changed when it is viewed on a small sc
 # Import
 
 ```js
-import { Modal, ModalHeader, ModalBody, ModalFooter } from '@narimanb/windmill-react-ui-tailwindcss-3'
+import { Modal, ModalHeader, ModalBody, ModalFooter } from '@narimanb/wreactui'
 ```
 
 # Basics
@@ -20,7 +20,7 @@ A modal is composed of four components: a root `Modal`, `ModalHeader`, `ModalBod
 > Code
 ```js
 import React, { useState } from 'react'
-import { Modal, ModalHeader, ModalBody, ModalFooter, Button } from '@narimanb/windmill-react-ui-tailwindcss-3'
+import { Modal, ModalHeader, ModalBody, ModalFooter, Button } from '@narimanb/wreactui'
 
 function ModalPage() {
 
