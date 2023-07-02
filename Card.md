@@ -1,7 +1,7 @@
 # Import
 
 ```js
-import { Card, CardBody } from '@narimanb/windmill-react-ui-tailwindcss-3'
+import { Card, CardBody } from '@narimanb/wreactui'
 ```
 # Complete example
 
