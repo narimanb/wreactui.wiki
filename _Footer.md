@@ -1,1 +1,1 @@
-Install via npm `npm i -D @narimanb/windmill-react-ui-tailwindcss-3`
+Original source: Estevan Maito `https://windmillui.com/react-ui`
