@@ -1,7 +1,7 @@
 # Input
 
 ```js
-import { Input } from '@narimanb/windmill-react-ui-tailwindcss-3'
+import { Input } from '@narimanb/wreactui'
 ```
 
 # Base
