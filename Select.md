@@ -1,7 +1,7 @@
 # Import
 
 ```js
-import { Select } from '@narimanb/windmill-react-ui-tailwindcss-3'
+import { Select } from '@narimanb/wreactui'
 ```
 
 # Base
