@@ -44,10 +44,19 @@ I think you'll understand better the following sections with a complete, context
         </TableCell>
       </TableRow>
     </TableBody>
-  </Table>
-  <TableFooter>
-    <Pagination totalResults={10} resultsPerPage={4} onChange={() => {}} label="Table navigation" />
-  </TableFooter>
+    <TableFooter>
+	<TableRow>
+	   <TableCell colSpan={3}>
+		<Pagination
+		    totalResults={1}
+		    resultsPerPage={1}
+		    onChange={() => {}}
+		    label="Table navigation"
+	         />
+	   </TableCell>
+	</TableRow>
+     </TableFooter>
+  </Table>  
 </TableContainer>
 ```
 
@@ -159,7 +168,7 @@ The `TableCell` is responsible for the `td` element and also just apply bare min
 
 # Table footer
 
-The `TableFooter` with it's name may trick some into placing it inside the `Table` component but, for flexibility, it sits **outside** of the `Table` but still **inside** of the `TableContainer`.
+The `TableFooter` placing it inside the `Table` component.
 
 In the vast majority of the cases where this component is needed, is to offer a `Pagination` component for the table.
 
@@ -170,10 +179,20 @@ Read `Pagination` docs for more.
 > Code
 ```js
 <TableContainer>
-  <Table></Table>
-  <TableFooter>
-    <Pagination totalResults={1} resultsPerPage={1} onChange={() => {}} label="Table navigation" />
-  </TableFooter>
+  <Table>
+    <TableFooter>
+	<TableRow>
+	   <TableCell>
+		<Pagination
+		    totalResults={1}
+		    resultsPerPage={1}
+		    onChange={() => {}}
+		    label="Table navigation"
+		 />
+	    </TableCell>
+	</TableRow>
+     </TableFooter>
+  </Table>
 </TableContainer>
 ```
 
