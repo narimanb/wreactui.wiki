@@ -1,14 +1,14 @@
-This page condensates information about the Windmill component that you may have already seen in Dark theme, Installation and Customization, but gives more details.
+This page condensates information about the Wreactui component that you may have already seen in Dark theme, Installation and Customization, but gives more details.
 
 # Import
 
 ```js
-import { Windmill } from '@narimanb/wreactui'
+import { Wreactui } from '@narimanb/wreactui'
 ```
 
 # Base
 
-The default `Windmill` component must encapsulate your root component and it doesn't apply any changes by default.
+The default `Wreactui` component must encapsulate your root component and it doesn't apply any changes by default.
 
 > This is only recommended if you just want to provide a single light theme.
 
@@ -16,9 +16,9 @@ The default `Windmill` component must encapsulate your root component and it doe
 ```js
 // App.js
 
-<Windmill>
+<Wreactui>
   <App />
-</Windmill>
+</Wreactui>
 ```
 
 # Use preferences
@@ -35,9 +35,9 @@ All of it taken care with single prop
 ```js
 // App.js
 
-<Windmill usePreferences>
+<Wreactui usePreferences>
   <App />
-</Windmill>
+</Wreactui>
 ```
 
 # Dark as default
@@ -48,9 +48,9 @@ The `dark` prop turns the dark theme the default.
 ```js
 // App.js
 
-<Windmill dark>
+<Wreactui dark>
   <App />
-</Windmill>
+</Wreactui>
 ```
 
 # Custom theme
@@ -61,9 +61,9 @@ You can merge a custom theme (that is, you don't need to create a complete theme
 ```js
 // App.js
 
-<Windmill theme={myTheme}>
+<Wreactui theme={myTheme}>
   <App />
-</Windmill>
+</Wreactui>
 ```
 
 # Props overview
