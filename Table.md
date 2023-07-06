@@ -50,8 +50,7 @@ I think you'll understand better the following sections with a complete, context
 		<Pagination
 		    totalResults={1}
 		    resultsPerPage={1}
-		    onChange={() => {}}
-		    label="Table navigation"
+		    onChange={() => {}}		    
 	         />
 	   </TableCell>
 	</TableRow>
@@ -186,8 +185,7 @@ Read `Pagination` docs for more.
 		<Pagination
 		    totalResults={1}
 		    resultsPerPage={1}
-		    onChange={() => {}}
-		    label="Table navigation"
+		    onChange={() => {}}		    
 		 />
 	    </TableCell>
 	</TableRow>
